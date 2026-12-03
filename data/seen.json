@@ -1231,5 +1231,13 @@
   "https://github.com/anthropics/anthropic-cli/releases/tag/sandboxes-v0.1.1": true,
   "https://github.com/anthropics/anthropic-cli/releases/tag/v2.13.0": true,
   "https://www.darioamodei.com/post/we-must-pace-the-frontier-part-2": true,
-  "https://docs.anthropic.com/en/release-notes/overview#december-1-2026": true
+  "https://docs.anthropic.com/en/release-notes/overview#december-1-2026": true,
+  "https://github.com/anthropics/claude-code/releases/tag/v2.1.335": true,
+  "https://github.com/anthropics/claude-code/releases/tag/v2.1.334": true,
+  "https://github.com/anthropics/claude-code/releases/tag/v2.1.333": true,
+  "https://github.com/anthropics/claude-code-action/releases/tag/v1.0.293": true,
+  "https://github.com/anthropics/claude-code-action/releases/tag/v1.0.292": true,
+  "https://github.com/anthropics/claude-agent-sdk-typescript/releases/tag/v0.3.335": true,
+  "https://github.com/anthropics/claude-agent-sdk-typescript/releases/tag/v0.3.334": true,
+  "https://github.com/anthropics/claude-agent-sdk-typescript/releases/tag/v0.3.333": true
 }
