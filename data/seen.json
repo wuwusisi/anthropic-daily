@@ -1253,5 +1253,6 @@
   "https://docs.anthropic.com/en/release-notes/overview#december-4-2026": true,
   "https://github.com/anthropics/claude-code/releases/tag/v2.1.337": true,
   "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.190": true,
-  "https://github.com/anthropics/claude-code-action/releases/tag/v1.0.295": true
+  "https://github.com/anthropics/claude-code-action/releases/tag/v1.0.295": true,
+  "https://github.com/anthropics/claude-code-action/releases/tag/v1.0.296": true
 }
