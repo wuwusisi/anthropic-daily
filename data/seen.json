@@ -1257,5 +1257,8 @@
   "https://github.com/anthropics/claude-code-action/releases/tag/v1.0.296": true,
   "https://github.com/anthropics/claude-code/releases/tag/v2.1.339": true,
   "https://github.com/anthropics/claude-agent-sdk-typescript/releases/tag/v0.3.339": true,
-  "https://github.com/anthropics/claude-agent-sdk-typescript/releases/tag/v0.3.337": true
+  "https://github.com/anthropics/claude-agent-sdk-typescript/releases/tag/v0.3.337": true,
+  "https://docs.anthropic.com/en/release-notes/overview#december-9-2026": true,
+  "https://github.com/anthropics/claude-code/releases/tag/v2.1.340": true,
+  "https://github.com/anthropics/claude-agent-sdk-typescript/releases/tag/v0.3.340": true
 }
