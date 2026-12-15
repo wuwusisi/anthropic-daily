@@ -1328,5 +1328,13 @@
   "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.21.0": true,
   "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.20.0": true,
   "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.19.0": true,
-  "https://github.com/anthropics/claude-code/releases/tag/v2.1.347": true
+  "https://github.com/anthropics/claude-code/releases/tag/v2.1.347": true,
+  "https://docs.anthropic.com/en/release-notes/overview#december-16-2026": true,
+  "https://github.com/anthropics/terraform-provider-anthropic": true,
+  "https://github.com/anthropics/claude-code/releases/tag/v2.1.348": true,
+  "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.194": true,
+  "https://github.com/anthropics/claude-agent-sdk-typescript/releases/tag/v0.3.348": true,
+  "https://github.com/anthropics/claude-agent-sdk-typescript/releases/tag/v0.3.347": true,
+  "https://github.com/anthropics/terraform-provider-anthropic/releases/tag/v0.2.0": true,
+  "https://github.com/anthropics/terraform-provider-anthropic/releases/tag/v0.1.0": true
 }
