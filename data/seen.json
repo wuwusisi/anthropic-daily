@@ -1336,5 +1336,6 @@
   "https://github.com/anthropics/claude-agent-sdk-typescript/releases/tag/v0.3.348": true,
   "https://github.com/anthropics/claude-agent-sdk-typescript/releases/tag/v0.3.347": true,
   "https://github.com/anthropics/terraform-provider-anthropic/releases/tag/v0.2.0": true,
-  "https://github.com/anthropics/terraform-provider-anthropic/releases/tag/v0.1.0": true
+  "https://github.com/anthropics/terraform-provider-anthropic/releases/tag/v0.1.0": true,
+  "https://github.com/anthropics/anthropic-sdk-go/releases/tag/v2.23.0": true
 }
