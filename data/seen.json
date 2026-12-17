@@ -1337,5 +1337,19 @@
   "https://github.com/anthropics/claude-agent-sdk-typescript/releases/tag/v0.3.347": true,
   "https://github.com/anthropics/terraform-provider-anthropic/releases/tag/v0.2.0": true,
   "https://github.com/anthropics/terraform-provider-anthropic/releases/tag/v0.1.0": true,
-  "https://github.com/anthropics/anthropic-sdk-go/releases/tag/v2.23.0": true
+  "https://github.com/anthropics/anthropic-sdk-go/releases/tag/v2.23.0": true,
+  "https://github.com/anthropics/anthropic-sdk-rust": true,
+  "https://github.com/anthropics/anthropic-sdk-rust/releases/tag/v0.2.0": true,
+  "https://github.com/anthropics/anthropic-sdk-rust/releases/tag/v0.1.0": true,
+  "https://github.com/anthropics/claude-code/releases/tag/v2.1.351": true,
+  "https://github.com/anthropics/claude-code/releases/tag/v2.1.350": true,
+  "https://github.com/anthropics/claude-code/releases/tag/v2.1.349": true,
+  "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.198": true,
+  "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.197": true,
+  "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.196": true,
+  "https://github.com/anthropics/claude-agent-sdk-typescript/releases/tag/v0.3.351": true,
+  "https://github.com/anthropics/claude-agent-sdk-typescript/releases/tag/v0.3.350": true,
+  "https://github.com/anthropics/claude-agent-sdk-typescript/releases/tag/v0.3.349": true,
+  "https://github.com/anthropics/anthropic-sdk-java/releases/tag/v3.24.0": true,
+  "https://github.com/anthropics/anthropic-sdk-java/releases/tag/v3.23.0": true
 }
