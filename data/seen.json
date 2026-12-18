@@ -1351,5 +1351,6 @@
   "https://github.com/anthropics/claude-agent-sdk-typescript/releases/tag/v0.3.350": true,
   "https://github.com/anthropics/claude-agent-sdk-typescript/releases/tag/v0.3.349": true,
   "https://github.com/anthropics/anthropic-sdk-java/releases/tag/v3.24.0": true,
-  "https://github.com/anthropics/anthropic-sdk-java/releases/tag/v3.23.0": true
+  "https://github.com/anthropics/anthropic-sdk-java/releases/tag/v3.23.0": true,
+  "https://docs.anthropic.com/en/release-notes/overview#december-17-2026": true
 }
